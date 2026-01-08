@@ -1,0 +1,246 @@
+[
+  {
+    "id": "intel-mcs-4",
+    "title": "MCS-4 (Intel 4004) Evaluation Kit",
+    "search": "Intel 4004",
+    "year": "1971",
+    "architecture": "4-bit",
+    "description":"First commercial microprocessor systems; early machine-code programming.",
+    "specs":{
+      "CPU":"Intel 4004",
+      "Clock":"740 kHz",
+      "Address Space":"12-bit",
+      "RAM":"External (up to 640 bytes)",
+      "ROM":"External",
+      "I/O":"External I/O chips",
+      "Power":"+15V, +5V",
+      "Programming":"Machine code"
+    }
+  },
+  {
+    "id": "intel-mcs-8",
+    "title": "Intel MCS-8 (8008) Evaluation Kit",
+    "search": "Intel 8008",
+    "year": "1972–1974",
+    "architecture": "8-bit",
+    "description":"Early computing & controllers; expanded address space compared to 4004.",
+    "specs":{
+      "CPU":"Intel 8008",
+      "Clock":"500–800 kHz",
+      "Address Space":"14-bit (16 KB)",
+      "RAM":"External",
+      "I/O":"Parallel I/O",
+      "Power":"+5V"
+    }
+  },
+  {
+    "id": "intel-mcs-48",
+    "title": "Intel MCS-48 (8048) Development Kit",
+    "search": "Intel 8048",
+    "year": "1976",
+    "architecture": "8-bit",
+    "description":"Microcontroller with on-chip ROM and GPIO used in industrial controllers.",
+    "specs":{
+      "MCU":"Intel 8048",
+      "Clock":"~11 MHz",
+      "ROM":"1 KB on-chip",
+      "RAM":"64 bytes",
+      "GPIO":"27",
+      "Timers":"1"
+    }
+  },
+  {
+    "id": "intel-8051",
+    "title": "Intel 8051 / 8751 Development Boards",
+    "search": "Intel 8051",
+    "year": "1980",
+    "architecture": "8-bit",
+    "description":"Highly successful MCU family; still used today in many embedded applications.",
+    "specs":{
+      "MCU":"Intel 8051 / 8751",
+      "Clock":"12 MHz",
+      "Flash/ROM":"4 KB",
+      "RAM":"128 bytes",
+      "GPIO":"32",
+      "UART":"1",
+      "Timers":"2"
+    }
+  },
+  {
+    "id": "motorola-6800-series",
+    "title": "Motorola 6800 / 6802 / 6809 Dev Kits",
+    "search": "Motorola 6800",
+    "year": "Late 1970s",
+    "architecture": "8-bit",
+    "description":"Used in automotive and industrial systems; external RAM and peripheral chips.",
+    "specs":{
+      "CPU":"Motorola 6800 / 6802 / 6809",
+      "Clock":"1–2 MHz",
+      "Address Space":"64 KB",
+      "RAM":"External",
+      "I/O":"Peripheral chips"
+    }
+  },
+  {
+    "id": "motorola-68hc11",
+    "title": "Motorola 68HC11 Evaluation Board",
+    "search": "Motorola 68HC11",
+    "year": "1985–1990s",
+    "architecture": "8-bit",
+    "description":"Popular in automotive ECU education and prototyping.",
+    "specs":{
+      "MCU":"MC68HC11",
+      "Clock":"8 MHz",
+      "RAM":"256 bytes",
+      "ROM":"8 KB",
+      "ADC":"8-channel, 8-bit",
+      "GPIO":"38"
+    }
+  },
+  {
+    "id": "zilog-z80",
+    "title": "Zilog Z80 Development Board",
+    "search": "Zilog Z80",
+    "year": "1976+",
+    "architecture": "8-bit",
+    "description":"Rich instruction set, popular in CP/M-era systems.",
+    "specs":{
+      "CPU":"Zilog Z80",
+      "Clock":"2.5–10 MHz",
+      "Address Space":"64 KB",
+      "RAM":"External",
+      "I/O":"Standard peripheral support"
+    }
+  },
+  {
+    "id": "atmel-at89c51",
+    "title": "Atmel AT89C51 Dev Board",
+    "search": "AT89C51",
+    "year": "1990s",
+    "architecture": "8051-based",
+    "description":"Used in education and industry; compatible with 8051 toolchains.",
+    "specs":{
+      "MCU":"AT89C51",
+      "Clock":"24 MHz",
+      "Flash":"4 KB",
+      "RAM":"128 bytes",
+      "GPIO":"32",
+      "UART":"1"
+    }
+  },
+  {
+    "id": "microchip-pic",
+    "title": "Microchip PIC16 / PIC18 Demo Boards",
+    "search": "PIC microcontroller",
+    "year": "1990s",
+    "architecture": "8-bit",
+    "description":"Widely used PIC demo boards for embedded control and learning.",
+    "specs":{
+      "Architecture":"8-bit",
+      "Clock":"PIC16 up to 20 MHz, PIC18 up to 40 MHz",
+      "Flash":"8–128 KB",
+      "RAM":"hundreds of bytes to a few KB",
+      "ADC":"Yes"
+    }
+  },
+  {
+    "id": "microchip-picdem",
+    "title": "Microchip PICDEM Series",
+    "search": "PICDEM",
+    "year": "1990s",
+    "architecture": "varies",
+    "description":"Demo platforms for PIC16, PIC18 and dsPIC families with common interfaces.",
+    "specs":{
+      "MCUs":"PIC16, PIC18, dsPIC",
+      "Interfaces":"UART, SPI, I2C",
+      "Tools":"MPLAB"
+    }
+  },
+  {
+    "id": "arm-versatile",
+    "title": "ARM Versatile / Integrator Boards",
+    "search": "ARM Versatile board",
+    "year": "Late 1990s",
+    "architecture": "32-bit ARM",
+    "description":"Early ARM research boards often running embedded Linux.",
+    "specs":{
+      "CPU":"ARM7 / ARM9",
+      "RAM":"64–256 MB",
+      "OS":"Linux (typical)",
+      "Interfaces":"Ethernet, USB"
+    }
+  },
+  {
+    "id": "ti-msp430",
+    "title": "TI MSP430 Evaluation Boards",
+    "search": "TI MSP430 LaunchPad",
+    "year": "2000s",
+    "architecture": "16-bit",
+    "description":"Ultra-low power MCUs for battery-powered devices.",
+    "specs":{
+      "MCU":"MSP430",
+      "Clock":"~16 MHz",
+      "RAM":"2–10 KB",
+      "Flash":"16–128 KB",
+      "Power":"Ultra-low power"
+    }
+  },
+  {
+    "id": "nxp-lpc2000",
+    "title": "NXP LPC2000 / LPC2100 Boards",
+    "search": "LPC2148",
+    "year": "2000s",
+    "architecture": "ARM7",
+    "description":"Early ARM learning platforms with USB support.",
+    "specs":{
+      "MCU":"LPC2148 (ARM7)",
+      "Clock":"~60 MHz",
+      "Flash":"512 KB",
+      "RAM":"32 KB",
+      "USB":"Yes"
+    }
+  },
+  {
+    "id": "st-stm32",
+    "title": "ST STM32 Evaluation Boards",
+    "search": "STM32",
+    "year": "2000s–present",
+    "architecture": "ARM Cortex",
+    "description":"Extensive family of Cortex-M and Cortex-A MCU evaluation boards used across industry.",
+    "specs":{
+      "CPU":"STM32F / G / H families (Cortex cores)",
+      "Clock":"up to 480 MHz",
+      "RAM":"up to 1 MB",
+      "Peripherals":"ADC, DAC, USB, Ethernet"
+    }
+  },
+  {
+    "id": "ti-tiva-c",
+    "title": "TI Tiva-C / Stellaris Boards",
+    "search": "Tiva C Series LaunchPad",
+    "year": "2010s",
+    "architecture": "Cortex-M4",
+    "description":"Control-oriented boards with good peripheral sets and Ethernet support.",
+    "specs":{
+      "MCU":"TM4C (Cortex-M4)",
+      "Clock":"~80 MHz",
+      "RAM":"32 KB",
+      "Flash":"256 KB",
+      "Ethernet":"Yes"
+    }
+  },
+  {
+    "id": "renesas-rl78",
+    "title": "Renesas RL78 / RX Evaluation Kits",
+    "search": "Renesas RL78",
+    "year": "2000s–present",
+    "architecture": "16-bit / 32-bit",
+    "description":"Popular in automotive and industrial embedded applications.",
+    "specs":{
+      "Architecture":"RL78 (16-bit), RX (32-bit)",
+      "Clock":"up to 240 MHz (RX)",
+      "RAM":"8–640 KB",
+      "Flash":"up to 2 MB"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A multi-volume embedded systems encyclopedia</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>A multi-volume embedded systems encyclopedia</h1>
+      <p class="tagline">Technical reference for vintage and modern evaluation & development boards — specs, architecture, and reference links. Served from GitHub Pages.</p>
+      <div class="search">
+        <input id="search" placeholder="Search boards (name, CPU, MCU, architecture)..." />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="toc" class="toc">
+      <h2>Volumes & Boards</h2>
+      <div id="boards" class="boards-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About this encyclopedia</h2>
+      <p>This project is a technical, multi-volume encyclopedia of embedded evaluation and development boards. Each entry includes architecture, clock, memory, I/O, power, and common use-cases. Images are retrieved in real-time from Wikipedia/Wikimedia Commons (when available) using the public REST/open search APIs. If an image is not found, a placeholder is shown.</p>
+      <p>The site is static and designed to be hosted with GitHub Pages. It pulls data from a JSON file (docs/data/boards.json) so you can expand volumes or add more boards easily.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Deployed at: <a href="https://SID22PEDANEKAR.github.io/embeddedbook/">SID22PEDANEKAR.github.io/embeddedbook</a></p>
+      <p>Repository: <a href="https://github.com/SID22PEDANEKAR/embeddedbook">SID22PEDANEKAR/embeddedbook</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
